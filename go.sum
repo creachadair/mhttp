@@ -1,5 +1,5 @@
-github.com/creachadair/mds v0.31.0 h1:h4SXXgallvZfD8CFQnQNAOtBkUGpZjPwNBRQpHpHM/g=
-github.com/creachadair/mds v0.31.0/go.mod h1:IZ3oLffgVNZ4O5WXTPxx7EX5ilSl1ypdv5FekYyynyI=
+github.com/creachadair/mds v0.32.0 h1:I/0CBg/YeUcLJhg8BPcqAR4Lh8LEz10d57Z6jr9uMdA=
+github.com/creachadair/mds v0.32.0/go.mod h1:bkcawiItEpkrhKwQZHaOVGGFgPG3lxYGC4qg2b4p4Mw=
 github.com/creachadair/tlsutil v0.0.0-20261012173906-e191bd5f287f h1:rBjic6yf2aXGMOzxLWb/jLZD5J2kXzM39aAEMl53Onw=
 github.com/creachadair/tlsutil v0.0.0-20261012173906-e191bd5f287f/go.mod h1:L0wuYTNCspIn/sjGX44fbtAGa85416/kKxF3VccTTNQ=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
